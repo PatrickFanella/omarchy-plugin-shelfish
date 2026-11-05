@@ -36,7 +36,7 @@ Add the Shelfish bar widget through Omarchy's bar settings if it is not added au
 1. Select the sliders icon to open Shelfish settings.
 2. Create or select a group.
 3. Set its name, icon, and direction.
-4. Add installed bar plugins from the available plugins list.
+4. Add enabled bar plugins from the available plugins list. Collapsed group members remain available.
 5. Use Up and Down to order groups and members.
 
 Select a group icon to reveal that group's widgets. Select it again to close the group. Right-click a group icon to open settings. Middle-click one to close all groups.
